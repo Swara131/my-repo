@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-box {
+  background: #4f46e5;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.logo-text {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.nav-links a {
+  margin: 0 14px;
+  text-decoration: none;
+  color: #c7d2fe;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.device-btn {
+  background: white;
+  color: black;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 72px;
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #60a5fa, #22d3ee, #6366f1);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  max-width: 700px;
+  margin: 30px auto;
+  color: #94a3b8;
+  font-size: 18px;
+}
+
+/* Buttons */
+.cta-buttons {
+  margin-top: 40px;
+}
+
+.primary-btn {
+  background: #4f46e5;
+  padding: 14px 28px;
+  border-radius: 30px;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 1px solid #334155;
+  padding: 14px 28px;
+  border-radius: 30px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #4338ca;
+}
+
+.secondary-btn:hover {
+  background: #020617;
+}

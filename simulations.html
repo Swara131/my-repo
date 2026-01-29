@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <span class="logo">W WalkInMyShoes</span>
+</header>
+
+<h1>Select Simulation</h1>
+
+<div class="cards">
+  <div class="card" onclick="go('simulation.html?type=color')">
+    Chromagenic World
+    <button>Launch VR</button>
+  </div>
+
+  <div class="card" onclick="go('simulation.html?type=vision')">
+    Vision Impairment
+    <button>Launch VR</button>
+  </div>
+
+  <div class="card" onclick="go('simulation.html?type=hearing')">
+    Hearing Loss
+    <button>Launch VR</button>
+  </div>
+
+  <div class="card" onclick="go('simulation.html?type=motor')">
+    Motor Disability
+    <button>Launch VR</button>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+<canvas id="scene"></canvas>
+
+<div class="left-panel">
+  <button onclick="setVision('normal')">Normal</button>
+  <button onclick="setVision('protanopia')">Protanopia</button>
+  <button onclick="setVision('deuteranopia')">Deuteranopia</button>
+</div>
+
+<div class="objective">
+  Find the high-contrast EXIT sign
+  <button onclick="completeObjective()">Confirm</button>
+</div>
+
+<div class="chatbot" id="chatbot"></div>
+
+<script src="js/simulation.js"></script>
+<script src="js/chatbot.js"></script>
+
+</body>
+</html>
